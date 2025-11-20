@@ -113,8 +113,7 @@ function moveCar(moveLeft: boolean) {
             music.playTone(carNote, music.beat(BeatFraction.Sixteenth))
             car.change(LedSpriteProperty.X, move)
             checkCollision()
-        }
-        
+        }      
     }
 }
 

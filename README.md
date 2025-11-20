@@ -26,7 +26,7 @@ The game follows a car driving through traffic, with increasing difficulty level
     <img src="res/MicroBit.png" alt="Micro Bit">
 </p> 
 
-Made in JavaScript, the code can be demoed on the following Micro Bit emulator found [here](https://makecode.microbit.org/).
+Made in JavaScript, the code can be found [here](src/app.js) and can be demoed on either a Micro Bit v2, or on the following [Micro Bit emulator](https://makecode.microbit.org/).
 
 Controls:
 
